@@ -1,0 +1,44 @@
+# AI Employee - Gold Tier Python Dependencies
+
+# Core dependencies (required for all watchers)
+# No external dependencies for basic watchers - uses Python standard library
+
+# Gmail Watcher Dependencies
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.0.0
+
+# WhatsApp Watcher Dependencies (Playwright)
+playwright>=1.40.0
+
+# Facebook Watcher Dependencies
+requests>=2.31.0
+
+# Orchestrator Dependencies
+pyyaml>=6.0
+
+# Scheduler (uses standard library only)
+
+# MCP Servers
+flask>=3.0.0
+requests>=2.31.0
+
+# Gold Tier: Odoo Integration
+# (Handled by odoo-mcp server separately)
+
+# Gold Tier: Facebook/Instagram Integration
+# (Handled by facebook-mcp server separately)
+
+# Gold Tier: Audit Logging
+# (Uses standard library)
+
+# Gold Tier: Error Recovery
+# (Uses standard library)
+
+# Optional: For development and testing
+# pytest>=8.0.0
+python-dotenv>=1.0.0
+
+# Installation:
+# pip install -r requirements.txt
+# playwright install  # Install browser binaries for Playwright

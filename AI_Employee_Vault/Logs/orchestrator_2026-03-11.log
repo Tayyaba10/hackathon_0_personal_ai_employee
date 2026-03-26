@@ -1,0 +1,269 @@
+2026-03-11 05:34:13,589 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-11 05:34:13,590 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-11 05:34:13,591 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-11 05:34:13,591 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-11 05:35:13,758 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 05:35:13,762 - Orchestrator - INFO - Processing: EMAIL_Your appeal was not approved_Google Business Profile busine_2026-03-11.md
+2026-03-11 05:35:13,809 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Your appeal was not approved_Google Business Profile busine_2026-03-11_20260311_053513.md
+2026-03-11 05:35:13,811 - Orchestrator - INFO - Action type: email
+2026-03-11 05:35:13,811 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': 'Google Business Profile <businessprofile-noreply@google.com>', 'to': 'abiyahmehmood.456t@gmail.com', 'subject': 'Your appeal was not approved', 'received': 'Tue, 10 Mar 2026 10:34:06 -0700', 'processed_at': '2026-03-11T05:35:00.129878', 'priority': 'high', 'status': 'pending', 'gmail_id': '19cd8d02b241d6ac', 'gmail_thread': '19cd8d02b241d6ac', 'has_attachments': False}
+2026-03-11 05:35:13,812 - Orchestrator - INFO - Requires approval: True
+2026-03-11 05:35:13,814 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_053513.md
+2026-03-11 05:35:13,818 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_053513.md
+2026-03-11 05:35:13,819 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Your appeal was not approved_Google Business Profile busine_2026-03-11_20260311_053513.md
+2026-03-11 05:35:13,820 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-11 05:36:44,927 - Orchestrator - INFO - Found 1 approved item(s)
+2026-03-11 05:36:45,340 - Orchestrator - INFO - Processing approved item: APPROVAL_EMAIL_20260311_053513.md
+2026-03-11 05:36:45,697 - Orchestrator - INFO - Approved action type: email
+2026-03-11 05:36:49,107 - Orchestrator - INFO - Sending email to businessprofile-noreply@google.com via MCP server...
+2026-03-11 05:36:49,108 - Orchestrator - INFO - Email subject: Re: Your appeal was not approved
+2026-03-11 05:36:49,110 - Orchestrator - INFO - Email body: Hi! Thanks for your email. This is an automated reply from my AI Employee system....
+2026-03-11 05:36:51,574 - Orchestrator - ERROR - Email MCP server error: 500
+2026-03-11 05:36:51,598 - Orchestrator - ERROR - MCP error details: {'error': 'Failed to send email: Token file not found: D:\\hackathon_0_personal_ai_employee\\.qwen\\skills\\email-mcp\\scripts\\token.json'}
+2026-03-11 05:36:51,609 - Orchestrator - ERROR - Error writing audit log: name 'json' is not defined
+2026-03-11 05:36:51,622 - Orchestrator - INFO - Moved to Done: APPROVAL_EMAIL_20260311_053513.md
+2026-03-11 05:39:21,912 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 05:39:21,913 - Orchestrator - INFO - Processing: EMAIL_Hello_Tayyaba. 456t tayyaba.456t@gma_2026-03-11.md
+2026-03-11 05:39:21,951 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Hello_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_053921.md
+2026-03-11 05:39:21,954 - Orchestrator - INFO - Action type: email
+2026-03-11 05:39:21,954 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': '"Tayyaba. 456t" <tayyaba.456t@gmail.com>', 'to': 'abiyah mehmood <abiyahmehmood.456t@gmail.com>', 'subject': 'Hello', 'received': 'Wed, 11 Mar 2026 05:38:39 +0500', 'processed_at': '2026-03-11T05:39:02.791610', 'priority': 'normal', 'status': 'pending', 'gmail_id': '19cda55159601ff1', 'gmail_thread': '19cda55159601ff1', 'has_attachments': False}
+2026-03-11 05:39:21,956 - Orchestrator - INFO - Requires approval: True
+2026-03-11 05:39:21,960 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_053921.md
+2026-03-11 05:39:21,962 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_053921.md
+2026-03-11 05:39:21,964 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Hello_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_053921.md
+2026-03-11 05:39:21,965 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-11 05:39:52,005 - Orchestrator - INFO - Found 1 approved item(s)
+2026-03-11 05:39:52,006 - Orchestrator - INFO - Processing approved item: APPROVAL_EMAIL_20260311_053921.md
+2026-03-11 05:39:52,045 - Orchestrator - INFO - Approved action type: email
+2026-03-11 05:39:52,045 - Orchestrator - INFO - Sending email to tayyaba.456t@gmail.com via MCP server...
+2026-03-11 05:39:52,046 - Orchestrator - INFO - Email subject: Re: Hello
+2026-03-11 05:39:52,047 - Orchestrator - INFO - Email body: Hi! Thanks for your email. This is an automated reply from my AI Employee system....
+2026-03-11 05:39:55,639 - Orchestrator - ERROR - Email MCP server error: 500
+2026-03-11 05:39:55,641 - Orchestrator - ERROR - MCP error details: {'error': 'Failed to send email: Failed to get user info: 401'}
+2026-03-11 05:39:55,643 - Orchestrator - ERROR - Error writing audit log: name 'json' is not defined
+2026-03-11 05:39:55,645 - Orchestrator - INFO - Moved to Done: APPROVAL_EMAIL_20260311_053921.md
+2026-03-11 05:47:22,142 - Orchestrator - INFO - Orchestrator stopped by user
+2026-03-11 05:50:39,745 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-11 05:50:39,746 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-11 05:50:39,746 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-11 05:50:39,746 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-11 05:51:35,738 - Orchestrator - INFO - Orchestrator stopped by user
+2026-03-11 05:51:39,731 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-11 05:51:39,731 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-11 05:51:39,732 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-11 05:51:39,732 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-11 05:51:39,775 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 05:51:39,777 - Orchestrator - INFO - Processing: EMAIL_Security alert_Google noreply@accounts.google_2026-03-11.md
+2026-03-11 05:51:39,827 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Security alert_Google noreply@accounts.google_2026-03-11_20260311_055139.md
+2026-03-11 05:51:39,828 - Orchestrator - INFO - Action type: email
+2026-03-11 05:51:39,828 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': 'Google <no-reply@accounts.google.com>', 'to': 'abiyahmehmood.456t@gmail.com', 'subject': 'Security alert', 'received': 'Wed, 11 Mar 2026 00:49:53 GMT', 'processed_at': '2026-03-11T05:51:33.961835', 'priority': 'high', 'status': 'pending', 'gmail_id': '19cda5f264281b86', 'gmail_thread': '19cda5f264281b86', 'has_attachments': False}
+2026-03-11 05:51:39,829 - Orchestrator - INFO - Requires approval: True
+2026-03-11 05:51:39,831 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_055139.md
+2026-03-11 05:51:39,837 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_055139.md
+2026-03-11 05:51:39,838 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Security alert_Google noreply@accounts.google_2026-03-11_20260311_055139.md
+2026-03-11 05:51:39,838 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-11 05:53:09,956 - Orchestrator - INFO - Found 1 approved item(s)
+2026-03-11 05:53:09,957 - Orchestrator - INFO - Processing approved item: APPROVAL_EMAIL_20260311_055139.md
+2026-03-11 05:53:10,005 - Orchestrator - INFO - Approved action type: email
+2026-03-11 05:53:11,704 - Orchestrator - INFO - Sending email to no-reply@accounts.google.com via MCP server...
+2026-03-11 05:53:11,754 - Orchestrator - INFO - Email subject: Re: Security alert
+2026-03-11 05:53:11,766 - Orchestrator - INFO - Email body: Hi! Thanks for your email. This is an automated reply from my AI Employee system....
+2026-03-11 05:53:15,295 - Orchestrator - ERROR - Email MCP server error: 500
+2026-03-11 05:53:15,298 - Orchestrator - ERROR - MCP error details: {'error': 'Failed to send email: Failed to get user info: 401'}
+2026-03-11 05:53:15,303 - Orchestrator - INFO - Moved to Done: APPROVAL_EMAIL_20260311_055139.md
+2026-03-11 06:12:04,923 - Orchestrator - INFO - Orchestrator stopped by user
+2026-03-11 06:12:27,426 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-11 06:12:27,427 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-11 06:12:27,427 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-11 06:12:27,428 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-11 06:13:10,781 - Orchestrator - INFO - Orchestrator stopped by user
+2026-03-11 06:13:15,143 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-11 06:13:15,144 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-11 06:13:15,144 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-11 06:13:15,144 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-11 06:15:15,346 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 06:15:15,347 - Orchestrator - INFO - Processing: EMAIL_HI_Tayyaba. 456t tayyaba.456t@gma_2026-03-11.md
+2026-03-11 06:15:15,390 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_HI_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_061515.md
+2026-03-11 06:15:15,390 - Orchestrator - INFO - Action type: email
+2026-03-11 06:15:15,391 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': '"Tayyaba. 456t" <tayyaba.456t@gmail.com>', 'to': 'abiyah mehmood <abiyahmehmood.456t@gmail.com>', 'subject': 'HI', 'received': 'Wed, 11 Mar 2026 06:14:14 +0500', 'processed_at': '2026-03-11T06:15:12.486071', 'priority': 'normal', 'status': 'pending', 'gmail_id': '19cda759c1e25911', 'gmail_thread': '19cda759c1e25911', 'has_attachments': False}
+2026-03-11 06:15:15,392 - Orchestrator - INFO - Requires approval: True
+2026-03-11 06:15:15,394 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_061515.md
+2026-03-11 06:15:15,395 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_061515.md
+2026-03-11 06:15:15,396 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_HI_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_061515.md
+2026-03-11 06:15:15,397 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-11 06:15:45,619 - Orchestrator - INFO - Found 1 approved item(s)
+2026-03-11 06:15:45,676 - Orchestrator - INFO - Processing approved item: APPROVAL_EMAIL_20260311_061515.md
+2026-03-11 06:15:45,778 - Orchestrator - INFO - Approved action type: email
+2026-03-11 06:15:46,540 - Orchestrator - INFO - Sending email to tayyaba.456t@gmail.com via MCP server...
+2026-03-11 06:15:46,540 - Orchestrator - INFO - Email subject: Re: HI
+2026-03-11 06:15:46,541 - Orchestrator - INFO - Email body: Hi! Thanks for your email. This is an automated reply from my AI Employee system....
+2026-03-11 06:15:50,367 - Orchestrator - ERROR - Email MCP server error: 500
+2026-03-11 06:15:50,370 - Orchestrator - ERROR - MCP error details: {'error': 'Failed to send email: Failed to get user info: 401'}
+2026-03-11 06:15:50,377 - Orchestrator - INFO - Moved to Done: APPROVAL_EMAIL_20260311_061515.md
+2026-03-11 06:19:37,976 - Orchestrator - INFO - Orchestrator stopped by user
+2026-03-11 06:19:41,790 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-11 06:19:41,791 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-11 06:19:41,791 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-11 06:19:41,791 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-11 06:21:42,402 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 06:21:42,435 - Orchestrator - INFO - Processing: EMAIL_HI how r u_Tayyaba. 456t tayyaba.456t@gma_2026-03-11.md
+2026-03-11 06:21:42,573 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_HI how r u_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_062142.md
+2026-03-11 06:21:42,592 - Orchestrator - INFO - Action type: email
+2026-03-11 06:21:42,613 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': '"Tayyaba. 456t" <tayyaba.456t@gmail.com>', 'to': 'abiyah mehmood <abiyahmehmood.456t@gmail.com>', 'subject': 'HI, how r u', 'received': 'Wed, 11 Mar 2026 06:20:31 +0500', 'processed_at': '2026-03-11T06:21:15.693192', 'priority': 'normal', 'status': 'pending', 'gmail_id': '19cda7b5f13b403a', 'gmail_thread': '19cda7b5f13b403a', 'has_attachments': False}
+2026-03-11 06:21:42,625 - Orchestrator - INFO - Requires approval: True
+2026-03-11 06:21:42,629 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_062142.md
+2026-03-11 06:21:42,631 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_062142.md
+2026-03-11 06:21:42,635 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_HI how r u_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_062142.md
+2026-03-11 06:21:42,637 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-11 06:22:12,677 - Orchestrator - INFO - Found 1 approved item(s)
+2026-03-11 06:22:12,678 - Orchestrator - INFO - Processing approved item: APPROVAL_EMAIL_20260311_062142.md
+2026-03-11 06:22:12,726 - Orchestrator - INFO - Approved action type: email
+2026-03-11 06:22:13,148 - Orchestrator - INFO - Sending email to tayyaba.456t@gmail.com via MCP server...
+2026-03-11 06:22:13,149 - Orchestrator - INFO - Email subject: Re: HI, how r u
+2026-03-11 06:22:13,149 - Orchestrator - INFO - Email body: Hi! Thanks for your email. This is an automated reply from my AI Employee system....
+2026-03-11 06:22:16,351 - Orchestrator - ERROR - Email MCP server error: 500
+2026-03-11 06:22:16,366 - Orchestrator - ERROR - MCP error details: {'error': 'Failed to send email: Failed to get user info: 401'}
+2026-03-11 06:22:16,372 - Orchestrator - INFO - Moved to Done: APPROVAL_EMAIL_20260311_062142.md
+2026-03-11 06:31:41,374 - Orchestrator - INFO - Orchestrator stopped by user
+2026-03-11 06:31:44,987 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-11 06:31:44,988 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-11 06:31:44,988 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-11 06:31:44,989 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-11 06:38:15,669 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 06:38:15,677 - Orchestrator - INFO - Processing: EMAIL_Hi_Tayyaba. 456t tayyaba.456t@gma_2026-03-11.md
+2026-03-11 06:38:15,737 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Hi_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_063815.md
+2026-03-11 06:38:15,741 - Orchestrator - INFO - Action type: email
+2026-03-11 06:38:15,742 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': '"Tayyaba. 456t" <tayyaba.456t@gmail.com>', 'to': 'abiyah mehmood <abiyahmehmood.456t@gmail.com>', 'subject': 'Hi', 'received': 'Wed, 11 Mar 2026 06:37:21 +0500', 'processed_at': '2026-03-11T06:38:01.054987', 'priority': 'normal', 'status': 'pending', 'gmail_id': '19cda8ac790f3bba', 'gmail_thread': '19cda8ac790f3bba', 'has_attachments': False}
+2026-03-11 06:38:15,745 - Orchestrator - INFO - Requires approval: True
+2026-03-11 06:38:15,748 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_063815.md
+2026-03-11 06:38:15,749 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_063815.md
+2026-03-11 06:38:15,750 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Hi_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_063815.md
+2026-03-11 06:38:15,763 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-11 06:38:45,820 - Orchestrator - INFO - Found 1 approved item(s)
+2026-03-11 06:38:45,821 - Orchestrator - INFO - Processing approved item: APPROVAL_EMAIL_20260311_063815.md
+2026-03-11 06:38:45,856 - Orchestrator - INFO - Approved action type: email
+2026-03-11 06:38:46,348 - Orchestrator - INFO - Sending email to tayyaba.456t@gmail.com via MCP server...
+2026-03-11 06:38:46,349 - Orchestrator - INFO - Email subject: Re: Hi
+2026-03-11 06:38:46,349 - Orchestrator - INFO - Email body: Hi! Thanks for your email. This is an automated reply from my AI Employee system....
+2026-03-11 06:38:53,172 - Orchestrator - INFO - Moved to Done: APPROVAL_EMAIL_20260311_063815.md
+2026-03-11 06:42:23,434 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 06:42:23,435 - Orchestrator - INFO - Processing: EMAIL_Re Hi_Tayyaba. 456t tayyaba.456t@gma_2026-03-11.md
+2026-03-11 06:42:23,473 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Re Hi_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_064223.md
+2026-03-11 06:42:23,479 - Orchestrator - INFO - Action type: email
+2026-03-11 06:42:23,480 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': '"Tayyaba. 456t" <tayyaba.456t@gmail.com>', 'to': 'abiyahmehmood.456t@gmail.com', 'subject': 'Re: Hi', 'received': 'Wed, 11 Mar 2026 06:40:19 +0500', 'processed_at': '2026-03-11T06:42:05.032395', 'priority': 'normal', 'status': 'pending', 'gmail_id': '19cda8d7c563683b', 'gmail_thread': '19cda8bfdbdc3714', 'has_attachments': False}
+2026-03-11 06:42:23,481 - Orchestrator - INFO - Requires approval: True
+2026-03-11 06:42:23,484 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_064223.md
+2026-03-11 06:42:23,485 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_064223.md
+2026-03-11 06:42:23,487 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Re Hi_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_064223.md
+2026-03-11 06:42:23,491 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-11 06:42:53,524 - Orchestrator - INFO - Found 1 approved item(s)
+2026-03-11 06:42:53,525 - Orchestrator - INFO - Processing approved item: APPROVAL_EMAIL_20260311_064223.md
+2026-03-11 06:42:53,528 - Orchestrator - INFO - Approved action type: email
+2026-03-11 06:42:53,529 - Orchestrator - INFO - Sending email to tayyaba.456t@gmail.com via MCP server...
+2026-03-11 06:42:53,530 - Orchestrator - INFO - Email subject: Re: Re: Hi
+2026-03-11 06:42:53,530 - Orchestrator - INFO - Email body: Hi! Thanks for your email. This is an automated reply from my AI Employee system....
+2026-03-11 06:42:59,122 - Orchestrator - INFO - Moved to Done: APPROVAL_EMAIL_20260311_064223.md
+2026-03-11 06:56:05,113 - Orchestrator - INFO - Orchestrator stopped by user
+2026-03-11 06:57:53,225 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-11 06:57:53,226 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-11 06:57:53,226 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-11 06:57:53,228 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-11 06:57:53,269 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 06:57:53,270 - Orchestrator - INFO - Processing: EMAIL_Re Re Hi_Tayyaba. 456t tayyaba.456t@gma_2026-03-11.md
+2026-03-11 06:57:53,305 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Re Re Hi_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_065753.md
+2026-03-11 06:57:53,308 - Orchestrator - INFO - Action type: email
+2026-03-11 06:57:53,308 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': '"Tayyaba. 456t" <tayyaba.456t@gmail.com>', 'to': 'abiyahmehmood.456t@gmail.com', 'subject': 'Re: Re: Hi', 'received': 'Wed, 11 Mar 2026 06:55:35 +0500', 'processed_at': '2026-03-11T06:56:10.724107', 'priority': 'normal', 'status': 'pending', 'gmail_id': '19cda9b771b75a12', 'gmail_thread': '19cda8fbdce4387a', 'has_attachments': False}
+2026-03-11 06:57:53,310 - Orchestrator - INFO - Requires approval: True
+2026-03-11 06:57:53,319 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_065753.md
+2026-03-11 06:57:53,320 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_065753.md
+2026-03-11 06:57:53,321 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_Re Re Hi_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_065753.md
+2026-03-11 06:57:53,322 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-11 06:59:53,672 - Orchestrator - INFO - Found 1 approved item(s)
+2026-03-11 06:59:53,677 - Orchestrator - INFO - Processing approved item: APPROVAL_EMAIL_20260311_065753.md
+2026-03-11 06:59:53,738 - Orchestrator - INFO - Approved action type: email
+2026-03-11 06:59:56,126 - Orchestrator - INFO - Sending email to tayyaba.456t@gmail.com via MCP server...
+2026-03-11 06:59:56,127 - Orchestrator - INFO - Email subject: Re: Re: Re: Hi
+2026-03-11 06:59:56,127 - Orchestrator - INFO - Email body: ("Hi tayyaba.456t@gmail.com,\nThank you for your email regarding 'Re: Re: Re: Hi'. I have received your message and will get back to you shortly.\nBest regards, AI Employee",)...
+2026-03-11 07:00:01,086 - Orchestrator - ERROR - Email MCP server error: 500
+2026-03-11 07:00:01,096 - Orchestrator - ERROR - MCP error details: {'error': "Failed to send email: 'list' object has no attribute 'encode'"}
+2026-03-11 07:00:01,106 - Orchestrator - INFO - Moved to Done: APPROVAL_EMAIL_20260311_065753.md
+2026-03-11 10:20:41,420 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-11 10:20:41,489 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-11 10:20:41,526 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-11 10:20:41,554 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-11 10:24:43,104 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 10:24:43,205 - Orchestrator - INFO - Processing: EMAIL_how are you_Tayyaba. 456t tayyaba.456t@gma_2026-03-11.md
+2026-03-11 10:24:43,455 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_how are you_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_102443.md
+2026-03-11 10:24:43,467 - Orchestrator - INFO - Action type: email
+2026-03-11 10:24:43,468 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': '"Tayyaba. 456t" <tayyaba.456t@gmail.com>', 'to': 'abiyah mehmood <abiyahmehmood.456t@gmail.com>', 'subject': 'how are you', 'received': 'Wed, 11 Mar 2026 10:22:43 +0500', 'processed_at': '2026-03-11T10:24:39.713324', 'priority': 'normal', 'status': 'pending', 'gmail_id': '19cdb59b75786246', 'gmail_thread': '19cdb59b75786246', 'has_attachments': False}
+2026-03-11 10:24:43,471 - Orchestrator - INFO - Requires approval: True
+2026-03-11 10:24:43,476 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_102443.md
+2026-03-11 10:24:43,488 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_102443.md
+2026-03-11 10:24:43,489 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_how are you_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_102443.md
+2026-03-11 10:24:43,500 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-11 10:25:13,586 - Orchestrator - INFO - Found 1 approved item(s)
+2026-03-11 10:25:13,587 - Orchestrator - INFO - Processing approved item: APPROVAL_EMAIL_20260311_102443.md
+2026-03-11 10:25:13,705 - Orchestrator - INFO - Approved action type: email
+2026-03-11 10:25:15,567 - Orchestrator - INFO - Sending email to tayyaba.456t@gmail.com via MCP server...
+2026-03-11 10:25:15,617 - Orchestrator - INFO - Email subject: Re: how are you
+2026-03-11 10:25:15,631 - Orchestrator - INFO - Email body: ("Hi tayyaba.456t@gmail.com,\nThank you for your email regarding 'Re: how are you'. I have received your message and will get back to you shortly.\nBest regards, AI Employee",)...
+2026-03-11 10:25:30,319 - Orchestrator - ERROR - Email MCP server error: 500
+2026-03-11 10:25:30,327 - Orchestrator - ERROR - MCP error details: {'error': "Failed to send email: 'list' object has no attribute 'encode'"}
+2026-03-11 10:25:30,391 - Orchestrator - INFO - Moved to Done: APPROVAL_EMAIL_20260311_102443.md
+2026-03-11 10:34:02,935 - Orchestrator - INFO - Orchestrator stopped by user
+2026-03-11 10:34:25,468 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-11 10:34:25,469 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-11 10:34:25,469 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-11 10:34:25,469 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-11 10:34:55,560 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 10:34:55,560 - Orchestrator - INFO - Processing: EMAIL_hello_Tayyaba. 456t tayyaba.456t@gma_2026-03-11.md
+2026-03-11 10:34:55,611 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_hello_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_103455.md
+2026-03-11 10:34:55,616 - Orchestrator - INFO - Action type: email
+2026-03-11 10:34:55,617 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': '"Tayyaba. 456t" <tayyaba.456t@gmail.com>', 'to': 'abiyah mehmood <abiyahmehmood.456t@gmail.com>', 'subject': 'hello', 'received': 'Wed, 11 Mar 2026 10:33:46 +0500', 'processed_at': '2026-03-11T10:34:29.860614', 'priority': 'normal', 'status': 'pending', 'gmail_id': '19cdb633902e2bda', 'gmail_thread': '19cdb633902e2bda', 'has_attachments': False}
+2026-03-11 10:34:55,618 - Orchestrator - INFO - Requires approval: True
+2026-03-11 10:34:55,620 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_103455.md
+2026-03-11 10:34:55,626 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_103455.md
+2026-03-11 10:34:55,626 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_hello_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_103455.md
+2026-03-11 10:34:55,629 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-11 10:35:25,667 - Orchestrator - INFO - Found 1 approved item(s)
+2026-03-11 10:35:25,668 - Orchestrator - INFO - Processing approved item: APPROVAL_EMAIL_20260311_103455.md
+2026-03-11 10:35:25,672 - Orchestrator - INFO - Approved action type: email
+2026-03-11 10:35:26,190 - Orchestrator - INFO - Sending email to tayyaba.456t@gmail.com via MCP server...
+2026-03-11 10:35:26,191 - Orchestrator - INFO - Email subject: Re: hello
+2026-03-11 10:35:26,191 - Orchestrator - INFO - Email body: Hi tayyaba.456t@gmail.com,
+Thank you for your email regarding 'Re: hello'. I have received your mess...
+2026-03-11 10:35:43,414 - Orchestrator - INFO - Moved to Done: APPROVAL_EMAIL_20260311_103455.md
+2026-03-11 10:45:00,559 - Orchestrator - INFO - Orchestrator stopped by user
+2026-03-11 10:45:05,345 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-11 10:45:05,346 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-11 10:45:05,347 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-11 10:45:05,347 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-11 10:47:05,559 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 10:47:05,560 - Orchestrator - INFO - Processing: EMAIL_hi  how r u_Tayyaba. 456t tayyaba.456t@gma_2026-03-11.md
+2026-03-11 10:47:05,625 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_hi  how r u_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_104705.md
+2026-03-11 10:47:05,626 - Orchestrator - INFO - Action type: email
+2026-03-11 10:47:05,627 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': '"Tayyaba. 456t" <tayyaba.456t@gmail.com>', 'to': 'abiyah mehmood <abiyahmehmood.456t@gmail.com>', 'subject': 'hi , how r u?', 'received': 'Wed, 11 Mar 2026 10:45:40 +0500', 'processed_at': '2026-03-11T10:46:35.767618', 'priority': 'normal', 'status': 'pending', 'gmail_id': '19cdb6e1ff3acd75', 'gmail_thread': '19cdb6e1ff3acd75', 'has_attachments': False}
+2026-03-11 10:47:05,627 - Orchestrator - INFO - Requires approval: True
+2026-03-11 10:47:05,629 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_104705.md
+2026-03-11 10:47:05,635 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_104705.md
+2026-03-11 10:47:05,646 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_hi  how r u_Tayyaba. 456t tayyaba.456t@gma_2026-03-11_20260311_104705.md
+2026-03-11 10:47:05,657 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-11 10:47:35,713 - Orchestrator - INFO - Found 1 approved item(s)
+2026-03-11 10:47:35,714 - Orchestrator - INFO - Processing approved item: APPROVAL_EMAIL_20260311_104705.md
+2026-03-11 10:47:35,753 - Orchestrator - INFO - Approved action type: email
+2026-03-11 10:47:36,515 - Orchestrator - INFO - Sending email to tayyaba.456t@gmail.com via MCP server...
+2026-03-11 10:47:36,516 - Orchestrator - INFO - Email subject: Re: hi , how r u?
+2026-03-11 10:47:36,518 - Orchestrator - INFO - Email body: Hi tayyaba.456t@gmail.com,
+Thank you for your email regarding 'Re: hi , how r u?'. I have received y...
+2026-03-11 10:47:43,489 - Orchestrator - INFO - Email sent successfully to tayyaba.456t@gmail.com
+2026-03-11 10:47:43,522 - Orchestrator - INFO - Moved to Done: APPROVAL_EMAIL_20260311_104705.md
+2026-03-11 11:25:18,357 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-11 11:25:18,368 - Orchestrator - INFO - Processing: EMAIL_abiyah heres your PIN 353171_LinkedIn securitynoreply@linke_2026-03-11.md
+2026-03-11 11:25:18,471 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_abiyah heres your PIN 353171_LinkedIn securitynoreply@linke_2026-03-11_20260311_112518.md
+2026-03-11 11:25:18,473 - Orchestrator - INFO - Action type: email
+2026-03-11 11:25:18,474 - Orchestrator - INFO - Metadata: {'type': 'email', 'from': 'LinkedIn <security-noreply@linkedin.com>', 'to': 'abiyah mehmood <abiyahmehmood.456t@gmail.com>', 'subject': "abiyah, here's your PIN 353171", 'received': 'Wed, 11 Mar 2026 06:23:15 +0000 (UTC)', 'processed_at': '2026-03-11T11:24:52.764557', 'priority': 'high', 'status': 'pending', 'gmail_id': '19cdb9072faea02e', 'gmail_thread': '19cdb9072faea02e', 'has_attachments': False}
+2026-03-11 11:25:18,476 - Orchestrator - INFO - Requires approval: True
+2026-03-11 11:25:18,481 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_112518.md
+2026-03-11 11:25:18,482 - Orchestrator - INFO - Approval request created: APPROVAL_EMAIL_20260311_112518.md
+2026-03-11 11:25:18,483 - Orchestrator - INFO - Plan created: PLAN_processing_EMAIL_abiyah heres your PIN 353171_LinkedIn securitynoreply@linke_2026-03-11_20260311_112518.md
+2026-03-11 11:25:18,484 - Orchestrator - INFO - Ready for Qwen Code processing

@@ -1,0 +1,15 @@
+2026/03/15-10:39:51.369 367c Reusing MANIFEST D:\hackathon_0_personal_ai_employee\.whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/03/15-10:39:51.371 367c Recovering log #884
+2026/03/15-10:39:51.558 367c Reusing old log D:\hackathon_0_personal_ai_employee\.whatsapp_session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000884.log 
+2026/03/15-10:39:53.690 3704 Compacting 1@1 + 9@2 files
+2026/03/15-10:39:53.728 3704 Level-0 table #889: started
+2026/03/15-10:39:53.846 3704 Level-0 table #889: 1151987 bytes OK
+2026/03/15-10:39:53.848 3704 Delete type=0 #884
+2026/03/15-10:39:54.082 3704 Generated table #887@1: 68810 keys, 2215137 bytes
+2026/03/15-10:39:54.283 3704 Generated table #890@1: 97869 keys, 2249262 bytes
+2026/03/15-10:39:54.481 3704 Generated table #891@1: 61915 keys, 2316200 bytes
+2026/03/15-10:39:54.599 3704 Generated table #892@1: 16007 keys, 2163187 bytes
+2026/03/15-10:39:54.752 3704 Generated table #893@1: 20502 keys, 2209139 bytes
+2026/03/15-10:39:54.870 3704 Generated table #894@1: 22635 keys, 2163628 bytes
+2026/03/15-10:39:54.987 3704 Generated table #895@1: 7781 keys, 2129259 bytes
+2026/03/15-10:39:55.083 3704 compacted to: files[ 1 1 10 0 0 0 0 ]

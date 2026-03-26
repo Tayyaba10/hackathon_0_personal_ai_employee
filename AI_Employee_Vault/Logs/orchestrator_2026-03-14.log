@@ -1,0 +1,26 @@
+2026-03-14 10:36:25,107 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-14 10:36:25,108 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-14 10:36:25,108 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-14 10:36:25,109 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-14 10:36:25,161 - Orchestrator - INFO - Found 1 pending item(s)
+2026-03-14 10:36:25,162 - Orchestrator - INFO - Processing: WHATSAPP_TEST_BOSS_2026-03-13.md
+2026-03-14 10:36:25,207 - Orchestrator - INFO - Plan created: PLAN_processing_WHATSAPP_TEST_BOSS_2026-03-13_20260314_103625.md
+2026-03-14 10:36:25,208 - Orchestrator - INFO - Action type: whatsapp_message
+2026-03-14 10:36:25,210 - Orchestrator - INFO - Metadata: {'type': 'whatsapp_message', 'from': 'Test Boss', 'message': 'URGENT: We need to discuss the project deadline ASAP', 'received': '2026-03-13T06:30:00', 'processed_at': '2026-03-13T06:30:00', 'priority': 'high', 'status': 'pending', 'keywords': ['urgent', 'project', 'deadline', 'asap']}
+2026-03-14 10:36:25,210 - Orchestrator - INFO - Requires approval: True
+2026-03-14 10:36:25,213 - Orchestrator - INFO - Approval request created: APPROVAL_WHATSAPP_MESSAGE_20260314_103625.md
+2026-03-14 10:36:25,214 - Orchestrator - INFO - Approval request created: APPROVAL_WHATSAPP_MESSAGE_20260314_103625.md
+2026-03-14 10:36:25,214 - Orchestrator - INFO - Plan created: PLAN_processing_WHATSAPP_TEST_BOSS_2026-03-13_20260314_103625.md
+2026-03-14 10:36:25,214 - Orchestrator - INFO - Ready for Qwen Code processing
+2026-03-14 10:40:20,188 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-14 10:40:20,189 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-14 10:40:20,189 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-14 10:40:20,190 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-14 10:47:30,757 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-14 10:47:30,758 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-14 10:47:30,759 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-14 10:47:30,759 - Orchestrator - INFO - Check interval: 30 seconds
+2026-03-14 11:12:49,916 - Orchestrator - INFO - Orchestrator initialized (Silver Tier)
+2026-03-14 11:12:49,917 - Orchestrator - INFO - Vault: D:\hackathon_0_personal_ai_employee\AI_Employee_Vault
+2026-03-14 11:12:49,918 - Orchestrator - INFO - Starting Orchestrator (Silver Tier)
+2026-03-14 11:12:49,918 - Orchestrator - INFO - Check interval: 30 seconds

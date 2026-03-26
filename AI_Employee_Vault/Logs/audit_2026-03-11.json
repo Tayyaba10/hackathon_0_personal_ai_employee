@@ -1,0 +1,75 @@
+[
+  {
+    "timestamp": "2026-03-11T05:53:15.299857",
+    "action_type": "email",
+    "file": "APPROVAL_EMAIL_20260311_055139.md"
+  },
+  {
+    "timestamp": "2026-03-11T06:15:50.371506",
+    "action_type": "email",
+    "file": "APPROVAL_EMAIL_20260311_061515.md"
+  },
+  {
+    "timestamp": "2026-03-11T06:22:16.369885",
+    "action_type": "email",
+    "file": "APPROVAL_EMAIL_20260311_062142.md"
+  },
+  {
+    "timestamp": "2026-03-11T06:38:53.136778",
+    "action_type": "email_sent",
+    "to": "tayyaba.456t@gmail.com",
+    "subject": "Re: Hi",
+    "message_id": "19cda8bfdbdc3714"
+  },
+  {
+    "timestamp": "2026-03-11T06:38:53.139437",
+    "action_type": "email",
+    "file": "APPROVAL_EMAIL_20260311_063815.md"
+  },
+  {
+    "timestamp": "2026-03-11T06:42:59.038063",
+    "action_type": "email_sent",
+    "to": "tayyaba.456t@gmail.com",
+    "subject": "Re: Re: Hi",
+    "message_id": "19cda8fbdce4387a"
+  },
+  {
+    "timestamp": "2026-03-11T06:42:59.086081",
+    "action_type": "email",
+    "file": "APPROVAL_EMAIL_20260311_064223.md"
+  },
+  {
+    "timestamp": "2026-03-11T07:00:01.100904",
+    "action_type": "email",
+    "file": "APPROVAL_EMAIL_20260311_065753.md"
+  },
+  {
+    "timestamp": "2026-03-11T10:25:30.332139",
+    "action_type": "email",
+    "file": "APPROVAL_EMAIL_20260311_102443.md"
+  },
+  {
+    "timestamp": "2026-03-11T10:35:43.384831",
+    "action_type": "email_sent",
+    "to": "tayyaba.456t@gmail.com",
+    "subject": "Re: hello",
+    "message_id": "19cdb64d222750d7"
+  },
+  {
+    "timestamp": "2026-03-11T10:35:43.387585",
+    "action_type": "email",
+    "file": "APPROVAL_EMAIL_20260311_103455.md"
+  },
+  {
+    "timestamp": "2026-03-11T10:47:43.490896",
+    "action_type": "email_sent",
+    "to": "tayyaba.456t@gmail.com",
+    "subject": "Re: hi , how r u?",
+    "message_id": "19cdb6fcf29edcb0"
+  },
+  {
+    "timestamp": "2026-03-11T10:47:43.493749",
+    "action_type": "email",
+    "file": "APPROVAL_EMAIL_20260311_104705.md"
+  }
+]
